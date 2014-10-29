@@ -1,4 +1,4 @@
-# Requirements
+### Requirements
 
 Before starting the tutorial, make sure that you meet the requirements of MicroHH.
 
@@ -13,8 +13,8 @@ In order to compile MicroHH you need:
 * Python + numpy (optional for running example cases)
 * Ipython + python-netcdf4 + matplotlib (optional for plotting results example cases)
 
-Compilation of the code
------------------------
+### Compilation of the code
+
 First, enter the config directory: 
 
     cd config
@@ -49,8 +49,8 @@ With the previous command you have triggered the build system and created the ma
 
 Your directory should contain a file named "microhh" now. This is the main executable.
 
-Running an example case
------------------------
+### Running an example case
+
 To start one of the included test cases, go back to the main directory and  open the directory "cases". Here, a collection of test cases has been included. In this example, we start the drycblles case, a simple large-eddy simulation of a dry convective boundary layer.
 
     cd cases/drycblles
