@@ -1,3 +1,3 @@
 Welcome to the MicroHH wiki!
 
-So far, we only have a [tutorial](Tutorial).
+We plan to extend this wiki over time.
