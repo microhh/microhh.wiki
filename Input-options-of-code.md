@@ -1,0 +1,1 @@
+All the input options of MicroHH are found in the cheat sheet that is stored in the `doc` subdirectory of the source code. They are sorted per category and the corresponding source code is found in the files that start with the name of the category.
