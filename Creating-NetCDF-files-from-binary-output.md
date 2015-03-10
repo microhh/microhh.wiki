@@ -2,4 +2,4 @@ In order to visualize or analyze three dimensional data or cross-sections, it is
 * `3d_to_nc.py` to convert the three dimensional data,
 * `xycross_to_nc.py` and `xzcross_to_nc.py` to convert the cross-sections.
 
-Copy the script to the directory of the binary files and edit the block that contains the settings. Keep in mind that the files have the endianness of the supercomputer that has produced them.
+Copy the script to the directory of the binary files and edit the block that contains the settings. Keep in mind that the files have the endianness of the supercomputer that has produced the binary files.
