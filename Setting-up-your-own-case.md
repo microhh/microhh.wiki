@@ -13,7 +13,7 @@ When the model is initialized with `./microhh init foo`, the executable reads th
 
 `WARNING no profile data for variable "u", values set to zero`
 
-MicroHH can also work with time varying input variables, which is currently implemented for the surface boundary conditions. This requires a file named `foo.prof`, where the value of the fields at different time steps can be described in the following way:
+MicroHH can also work with time varying input variables. This is currently implemented for the surface boundary conditions. Setting the time varying values requires a file named `foo.prof` that describes the values of the fields at different time steps in the following way:
 
        t     sbot[th]
        0.        0.0
