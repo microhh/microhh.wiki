@@ -9,7 +9,7 @@ Then, each required field that can be initialized from a profile needs to be add
     3.50000000000000E+02 3.01050000000000E+02
     ... and so it continues
 
-When the model is initialized with `./microhh init foo`, the model reads the fields. In case the field is not found, the model initialized the field to zeros:
+When the model is initialized with `./microhh init foo`, the executable reads the fields from `foo.prof`. In case the requested field is not found, the model initialized the field to zeros:
 
 `WARNING no profile data for variable "u", values set to zero`
 
