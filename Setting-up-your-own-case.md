@@ -10,6 +10,7 @@ Then, each required field that can be initialized from a profile needs to be add
     ... and so it continues
 
 When the model is initialized with `./microhh init foo`, the model reads the fields. In case the field is not found, the model initialized the field to zeros:
+
 `WARNING no profile data for variable "u", values set to zero`
 
 MicroHH can also work with time varying input variables, which is currently implemented for the surface boundary conditions. This requires a file named `foo.prof`, where the value of the fields at different time steps can be described in the following way:
