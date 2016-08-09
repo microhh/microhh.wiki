@@ -13,6 +13,8 @@ In order to compile MicroHH you need:
 * Python + numpy (optional for running example cases)
 * Ipython + python-netcdf4 + matplotlib (optional for plotting results example cases)
 
+If you are running on OSX, please install also the GNU sed (gnu-sed in Homebrew, or gsed in MacPorts)
+
 ### Compilation of the code
 
 First, enter the config directory: 
