@@ -5,7 +5,7 @@ Before starting the tutorial, make sure that you meet the requirements of MicroH
 In order to compile MicroHH you need:
 * C++ compiler
 * FFTW3 libraries
-* NetCDF4
+* NetCDF4-C and NetCDF-CXX4 libaries _(note that the legacy netCDF C++ library is no longer supported)_
 * CMake
 * MPI2/3 implementation (optional for MPI support)
 * CUDA (optional for GPU support)
