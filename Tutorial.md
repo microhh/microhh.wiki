@@ -17,7 +17,7 @@ If you are running on OSX, please install also the GNU sed (gnu-sed in Homebrew,
 
 ### Compilation of the code
 
-First, enter the config directory: 
+At the starting point of this tutorial, we assume that you are in the main directory of MicroHH. First, we will take care of the configuration file. Enter the config directory: 
 
     cd config
 
