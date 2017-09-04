@@ -3,7 +3,7 @@ The MicroHH code uses advanced C++ that can be quite intimidating at first to sc
 
 # A typical MicroHH class
 ## The header file
-```cpp
+```cpp line-numbers
 #ifndef ADVEC
 #define ADVEC
 
