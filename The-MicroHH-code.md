@@ -1,8 +1,6 @@
 # Introduction
 The MicroHH code uses advanced C++ that can be quite intimidating at first to scientists with little experience in C++. This document will help you understand the logic behind the code better.
 
-# The structure
-
 # A typical MicroHH class
 ## The header file
 ```cpp
@@ -38,8 +36,8 @@ class Advec
         virtual double get_cfl(double) = 0; ///< Retrieve the CFL number.
 
     protected:
-        Master& master; ///< Pointer to master class.
-        Grid<TF>& grid; ///< Pointer to grid class.
+        Master& master; ///< Reference to master class.
+        Grid<TF>& grid; ///< Reference to grid class.
         Fields<TF>& fields; ///< Pointer to fields class.
 
         double cflmax; ///< Maximum allowed value for the CFL criterion.
@@ -49,3 +47,10 @@ class Advec
 };
 #endif
 ```
+
+The headers contained between the preprocessor statements
+```cpp
+#ifndef ADVEC
+#define ADVEC
+// Code goes here...
+#endif
