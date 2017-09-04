@@ -1,0 +1,1 @@
+The classes of the MicroHH model components all have a similar structure. In this wiki entry, we will discuss the advection class.
