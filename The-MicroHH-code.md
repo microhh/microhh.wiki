@@ -54,4 +54,5 @@ The header is contained between the preprocessor statements
 #define ADVEC
 // Code goes here...
 #endif
+```
 These statements ensure that the header is loaded only once. The first time the header file is included, the precompiler variable `ADVEC` is not defined. Statement `#ifndef ADVEC` (*is-not-defined*) evaluates to `true`, thus we proceed to `#define ADVEC`, which ensures that the next time the file is included it is no longer read.
