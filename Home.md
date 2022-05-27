@@ -1,3 +1,1 @@
-Welcome to the MicroHH wiki!
-
-In case essential information is lacking, let us know what you are missing!
+Documentation and a tutorial for MicroHH is available at [microhh.readthedocs.io](https://microhh.readthedocs.io/en/latest/)
